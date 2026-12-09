@@ -6,6 +6,8 @@
 
 ## 보는 방법
 
+- 웹 주소(로그인 없이 누구나): https://achimhae.github.io/ahcoc-design-mockup/ — GitHub Pages 정적 호스팅, 저장소 https://github.com/achimhae/ahcoc-design-mockup (공개). 검색 노출은 막아 둠(noindex, robots.txt)
+- 고친 내용을 올릴 때: 이 폴더에서 `git add -A`, `git commit`, `git push` 하면 1~2분 뒤 웹 주소에 반영됨
 - `index.html`을 브라우저로 열면 됨. 웹폰트(고운바탕, 프리텐다드)를 인터넷에서 불러오므로 인터넷 연결이 필요함
 - 로컬 서버로 볼 때: `python -m http.server 8640 --directory 디자인_시안` 후 `http://localhost:8640`
 - 전체 화면 목록과 디자인 기준은 `design-system.html`에 있음
