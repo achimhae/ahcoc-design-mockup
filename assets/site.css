@@ -605,7 +605,7 @@ li[id^="course-"]:target .course-card, .session:target, .route__stop:target .rou
 
 /* ---------- 메인 배너 탭: 노출 순서대로 1~4개 (1순위가 첫 탭) ---------- */
 .promo .promo-tabs button { padding: var(--sp-3) var(--sp-3) var(--sp-3) 0; min-width: 0; }
-.promo .promo-tabs button b { display: block; margin: 0 0 2px; font-size: var(--fs-base); overflow: hidden; text-overflow: ellipsis; }
+.promo .promo-tabs button b { display: block; margin: 0; font-size: var(--fs-base); overflow: hidden; text-overflow: ellipsis; }
 .promo .promo-tabs button + button { padding-left: var(--sp-3); }
 @media (max-width: 640px) {
   .promo .promo-tabs { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
