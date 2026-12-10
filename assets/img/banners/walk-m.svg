@@ -5,20 +5,18 @@
   <text x="56" y="130" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="24" font-weight="600" fill="#2E7D6B">2027 봄 · 3월 첫째 주부터 매주 한 코스</text>
   <text x="56" y="230" font-family="'Gowun Batang','Noto Serif KR','Nanum Myeongjo','Batang',serif" font-size="64" font-weight="700" fill="#1B2A47">서울 근대사 산책</text>
   <text x="56" y="290" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="25" fill="#3A4558">근대사가 바뀐 자리를 해설사와 함께 걷습니다</text>
-  <rect x="56" y="336" width="250" height="54" fill="#2E7D6B"/>
-  <text x="181.0" y="371" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">일정과 신청 보기</text>
-  <line x1="70" y1="540" x2="650" y2="540" stroke="#2E7D6B" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
-  <circle cx="70.0" cy="540" r="13" fill="#C58B2C" stroke="#C58B2C" stroke-width="4"/>
-  <text x="70.0" y="580" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">갑신정변</text>
-  <circle cx="186.0" cy="540" r="13" fill="#FFFFFF" stroke="#2E7D6B" stroke-width="4"/>
-  <text x="186.0" y="580" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">갑오개혁</text>
-  <circle cx="302.0" cy="540" r="13" fill="#FFFFFF" stroke="#2E7D6B" stroke-width="4"/>
-  <text x="302.0" y="580" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">대한제국</text>
-  <circle cx="418.0" cy="540" r="13" fill="#FFFFFF" stroke="#2E7D6B" stroke-width="4"/>
-  <text x="418.0" y="580" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">자주</text>
-  <circle cx="534.0" cy="540" r="13" fill="#FFFFFF" stroke="#2E7D6B" stroke-width="4"/>
-  <text x="534.0" y="580" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">반일</text>
-  <circle cx="650.0" cy="540" r="13" fill="#FFFFFF" stroke="#2E7D6B" stroke-width="4"/>
-  <text x="650.0" y="580" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">북촌</text>
+  <line x1="70" y1="500" x2="650" y2="500" stroke="#2E7D6B" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="70.0" cy="500" r="13" fill="#C58B2C" stroke="#C58B2C" stroke-width="4"/>
+  <text x="70.0" y="540" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">갑신정변</text>
+  <circle cx="186.0" cy="500" r="13" fill="#FFFFFF" stroke="#2E7D6B" stroke-width="4"/>
+  <text x="186.0" y="540" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">갑오개혁</text>
+  <circle cx="302.0" cy="500" r="13" fill="#FFFFFF" stroke="#2E7D6B" stroke-width="4"/>
+  <text x="302.0" y="540" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">대한제국</text>
+  <circle cx="418.0" cy="500" r="13" fill="#FFFFFF" stroke="#2E7D6B" stroke-width="4"/>
+  <text x="418.0" y="540" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">자주</text>
+  <circle cx="534.0" cy="500" r="13" fill="#FFFFFF" stroke="#2E7D6B" stroke-width="4"/>
+  <text x="534.0" y="540" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">반일</text>
+  <circle cx="650.0" cy="500" r="13" fill="#FFFFFF" stroke="#2E7D6B" stroke-width="4"/>
+  <text x="650.0" y="540" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">북촌</text>
   <text x="702" y="704" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5A6476" text-anchor="end" opacity="0.8">배너 이미지 예시 720×720</text>
 </svg>

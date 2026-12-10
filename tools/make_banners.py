@@ -19,7 +19,6 @@ class Banner:
     label: str
     title: str
     sub: str
-    cta: str
     bg_from: str
     bg_to: str
     accent: str
@@ -28,16 +27,13 @@ class Banner:
 
 BANNERS = (
     Banner("walk", "2027 봄 · 3월 첫째 주부터 매주 한 코스", "서울 근대사 산책",
-           "근대사가 바뀐 자리를 해설사와 함께 걷습니다", "일정과 신청 보기",
-           "#DCE7F0", "#F5F8FB", "#2E7D6B",
+           "근대사가 바뀐 자리를 해설사와 함께 걷습니다", "#DCE7F0", "#F5F8FB", "#2E7D6B",
            ("갑신정변", "갑오개혁", "대한제국", "자주", "반일", "북촌")),
     Banner("lecture", "5월 매주 화요일 저녁 7시 · 수강료 없음", "전쟁사 강좌",
-           "외세에 맞선 네 번의 싸움을 저녁 강의로", "강좌 안내 보기",
-           "#F1E6D6", "#FBF7F1", "#A9672A",
+           "외세에 맞선 네 번의 싸움을 저녁 강의로", "#F1E6D6", "#FBF7F1", "#A9672A",
            ("수당 전쟁", "임진왜란", "신미양요", "갑오농민전쟁")),
     Banner("trip", "6월 10일 ~ 14일 · 4박 5일 · 30명", "고구려 역사기행",
-           "고구려의 도읍과 국경 산성을 찾아갑니다", "기행 일정 보기",
-           "#D9E9E1", "#F3F8F5", "#2E6B5E",
+           "고구려의 도읍과 국경 산성을 찾아갑니다", "#D9E9E1", "#F3F8F5", "#2E6B5E",
            ("오녀산성", "백두산", "집안", "안시성", "귀국")),
 )
 
@@ -74,9 +70,7 @@ def svg(b: Banner, w: int, h: int) -> str:
     pad = 64 if wide else 56
     t_size, l_size, s_size = (62, 22, 26) if wide else (64, 24, 25)
     y_label, y_title, y_sub = (118, 204, 256) if wide else (130, 230, 290)
-    cta_y = 296 if wide else 336
-    cta_w = 230 if wide else 250
-    route_y = 410 if wide else 540
+    route_y = 380 if wide else 500
     bg = scenery(b, w, h, 300 if wide else 450)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{b.title}">
   <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{b.bg_from}"/><stop offset="1" stop-color="{b.bg_to}"/></linearGradient></defs>
@@ -85,8 +79,6 @@ def svg(b: Banner, w: int, h: int) -> str:
   <text x="{pad}" y="{y_label}" font-family="{SANS}" font-size="{l_size}" font-weight="600" fill="{b.accent}">{b.label}</text>
   <text x="{pad}" y="{y_title}" font-family="{SERIF}" font-size="{t_size}" font-weight="700" fill="{INK}">{b.title}</text>
   <text x="{pad}" y="{y_sub}" font-family="{SANS}" font-size="{s_size}" fill="#3A4558">{b.sub}</text>
-  <rect x="{pad}" y="{cta_y}" width="{cta_w}" height="54" fill="{b.accent}"/>
-  <text x="{pad + cta_w / 2}" y="{cta_y + 35}" font-family="{SANS}" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">{b.cta}</text>
   {route(b, pad + 14, w - pad - 14, route_y, 13, 18 if wide else 17)}
   <text x="{w - 18}" y="{h - 16}" font-family="{SANS}" font-size="14" fill="#5A6476" text-anchor="end" opacity="0.8">배너 이미지 예시 {w}×{h}</text>
 </svg>

@@ -5,16 +5,14 @@
   <text x="64" y="118" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="22" font-weight="600" fill="#A9672A">5월 매주 화요일 저녁 7시 · 수강료 없음</text>
   <text x="64" y="204" font-family="'Gowun Batang','Noto Serif KR','Nanum Myeongjo','Batang',serif" font-size="62" font-weight="700" fill="#1B2A47">전쟁사 강좌</text>
   <text x="64" y="256" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="26" fill="#3A4558">외세에 맞선 네 번의 싸움을 저녁 강의로</text>
-  <rect x="64" y="296" width="230" height="54" fill="#A9672A"/>
-  <text x="179.0" y="331" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">강좌 안내 보기</text>
-  <line x1="78" y1="410" x2="1122" y2="410" stroke="#A9672A" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
-  <circle cx="78.0" cy="410" r="13" fill="#C58B2C" stroke="#C58B2C" stroke-width="4"/>
-  <text x="78.0" y="451" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="18" fill="#1B2A47" text-anchor="middle">수당 전쟁</text>
-  <circle cx="426.0" cy="410" r="13" fill="#FFFFFF" stroke="#A9672A" stroke-width="4"/>
-  <text x="426.0" y="451" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="18" fill="#1B2A47" text-anchor="middle">임진왜란</text>
-  <circle cx="774.0" cy="410" r="13" fill="#FFFFFF" stroke="#A9672A" stroke-width="4"/>
-  <text x="774.0" y="451" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="18" fill="#1B2A47" text-anchor="middle">신미양요</text>
-  <circle cx="1122.0" cy="410" r="13" fill="#FFFFFF" stroke="#A9672A" stroke-width="4"/>
-  <text x="1122.0" y="451" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="18" fill="#1B2A47" text-anchor="middle">갑오농민전쟁</text>
+  <line x1="78" y1="380" x2="1122" y2="380" stroke="#A9672A" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="78.0" cy="380" r="13" fill="#C58B2C" stroke="#C58B2C" stroke-width="4"/>
+  <text x="78.0" y="421" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="18" fill="#1B2A47" text-anchor="middle">수당 전쟁</text>
+  <circle cx="426.0" cy="380" r="13" fill="#FFFFFF" stroke="#A9672A" stroke-width="4"/>
+  <text x="426.0" y="421" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="18" fill="#1B2A47" text-anchor="middle">임진왜란</text>
+  <circle cx="774.0" cy="380" r="13" fill="#FFFFFF" stroke="#A9672A" stroke-width="4"/>
+  <text x="774.0" y="421" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="18" fill="#1B2A47" text-anchor="middle">신미양요</text>
+  <circle cx="1122.0" cy="380" r="13" fill="#FFFFFF" stroke="#A9672A" stroke-width="4"/>
+  <text x="1122.0" y="421" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="18" fill="#1B2A47" text-anchor="middle">갑오농민전쟁</text>
   <text x="1182" y="504" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5A6476" text-anchor="end" opacity="0.8">배너 이미지 예시 1200×520</text>
 </svg>
