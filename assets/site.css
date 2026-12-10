@@ -570,3 +570,12 @@ li[id^="course-"]:target .course-card, .session:target, .route__stop:target .rou
 .promo-banner:focus-visible { outline: 3px solid var(--ochre); outline-offset: 3px; }
 .promo .promo-tabs { border-top: 0; margin-top: var(--sp-1); }
 @media (prefers-reduced-motion: reduce) { .promo-banner img { transition: none; } .promo-banner:hover img { transform: none; } }
+
+/* ---------- 행사 상세 페이지 머리: 메인 배너와 같은 이미지를 오른쪽에 ---------- */
+.page-head--event { padding-block: var(--sp-6); }
+.page-head--event::before, .page-head--event::after { display: none; }
+.page-head--event .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 30rem); gap: var(--sp-6); align-items: center; }
+.page-head--event h1 { font-size: var(--fs-2xl); }
+.page-head__visual { margin: 0; border: 1px solid var(--line); background: var(--white); line-height: 0; }
+.page-head__visual img { width: 100%; height: auto; display: block; }
+@media (max-width: 900px) { .page-head--event .container { grid-template-columns: 1fr; } .page-head__visual { order: -1; } }
