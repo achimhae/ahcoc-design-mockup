@@ -34,7 +34,7 @@ def theme_bar(current_dir: str, page: str) -> str:
 def convert(html: str, folder: str, theme_css, page: str) -> str:
     if not CSS_LINK.search(html) or not BODY_OPEN.search(html):
         raise ValueError(f"{page}: 스타일 링크나 body 태그를 찾지 못함")
-    out = html.replace('href="assets/', 'href="../assets/').replace('src="assets/', 'src="../assets/')
+    out = html.replace('href="assets/', 'href="../assets/').replace('src="assets/', 'src="../assets/').replace('srcset="assets/', 'srcset="../assets/')
     if theme_css:
         out = re.sub(
             r'(<link rel="stylesheet" href="\.\./assets/site\.css\?v=\d+">)',

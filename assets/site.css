@@ -561,3 +561,12 @@ li[id^="course-"]:target .course-card, .session:target, .route__stop:target .rou
 .promo__visual { padding-top: var(--sp-5); }
 .promo .route--h .route__name { font-size: var(--fs-base); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 860px) { .promo .route--h .route__name { white-space: normal; } }
+
+/* ---------- 메인 홍보: 통 배너 이미지 (PC 1200×520, 모바일 720×720) ---------- */
+.promo__main { display: flex; flex-direction: column; justify-content: center; padding-block: var(--sp-5) 0; }
+.promo-banner { display: block; line-height: 0; border: 1px solid var(--promo-line); background: var(--white); overflow: hidden; }
+.promo-banner img { display: block; width: 100%; height: auto; transition: transform .4s ease; }
+.promo-banner:hover img { transform: scale(1.015); }
+.promo-banner:focus-visible { outline: 3px solid var(--ochre); outline-offset: 3px; }
+.promo .promo-tabs { border-top: 0; margin-top: var(--sp-1); }
+@media (prefers-reduced-motion: reduce) { .promo-banner img { transition: none; } .promo-banner:hover img { transform: none; } }
