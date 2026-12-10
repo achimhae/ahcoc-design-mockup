@@ -10,12 +10,14 @@
   --ink: #1B2A47;          /* 주색: 먹남 */
   --ink-2: #2C3E63;
   --ink-soft: #E4E8F0;
+  --deep: #2C4A7C;         /* 첫 화면 바탕: 밝은 남색 */
+  --deep-2: #284470;       /* 푸터 바탕 */
   --verdigris: #2E7D6B;    /* 강조색: 녹청, 동선선 */
   --verdigris-dark: #22604F;
   --verdigris-soft: #E3F0EC;
   --ochre: #C58B2C;        /* 보조: 황토, 역(station) 표시 전용 */
   --ochre-soft: #F5EAD3;
-  --paper: #F4F5F2;        /* 바탕 구획 */
+  --paper: #F7F8F6;        /* 바탕 구획 */
   --white: #FFFFFF;
   --text: #1D2330;
   --muted: #586172;
@@ -172,7 +174,7 @@ li[id^="course-"]:target .course-card, .session:target, .route__stop:target .rou
 .route--v .route__dot { top: 2px; }
 
 .route--on-dark::before { background: rgba(255,255,255,0.55); }
-.route--on-dark .route__dot { background: var(--ink); border-color: #9FD3C5; color: #CDEBE3; }
+.route--on-dark .route__dot { background: var(--deep); border-color: #9FD3C5; color: #CDEBE3; }
 .route--on-dark .route__stop.is-now .route__dot { background: var(--ochre); border-color: var(--ochre); color: var(--white); }
 .route--on-dark .route__name { color: var(--white); }
 .route--on-dark .route__when, .route--on-dark .route__desc { color: #C9D2E3; }
@@ -296,23 +298,23 @@ li[id^="course-"]:target .course-card, .session:target, .route__stop:target .rou
 .form-status[hidden] { display: none; }
 
 /* ---------- 12. 푸터 ---------- */
-.site-footer { background: var(--ink); color: #C9D2E3; padding-block: var(--sp-8) var(--sp-6); font-size: var(--fs-sm); }
+.site-footer { background: var(--deep-2); color: #D5DCEA; padding-block: var(--sp-8) var(--sp-6); font-size: var(--fs-sm); }
 .site-footer a { color: var(--white); }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--sp-7); }
 @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr; gap: var(--sp-6); } }
 .footer-brand { display: flex; align-items: center; gap: var(--sp-3); font-family: var(--font-serif); font-size: var(--fs-lg); color: var(--white); margin-bottom: var(--sp-4); }
 .footer-brand__mark { width: 36px; height: 36px; background: var(--white); border-radius: 50%; padding: 3px; }
 .footer-info { display: grid; grid-template-columns: max-content 1fr; gap: var(--sp-1) var(--sp-4); }
-.footer-info dt { color: #8F9DB8; }
+.footer-info dt { color: #A9B6CE; }
 .footer-info dd { margin: 0; }
-.site-footer h2 { font-family: var(--font-sans); font-size: var(--fs-sm); color: #8F9DB8; font-weight: 600; margin-bottom: var(--sp-3); }
+.site-footer h2 { font-family: var(--font-sans); font-size: var(--fs-sm); color: #A9B6CE; font-weight: 600; margin-bottom: var(--sp-3); }
 .footer-links { list-style: none; display: grid; gap: var(--sp-2); }
 .footer-links a { text-decoration: none; }
 .footer-links a:hover { text-decoration: underline; }
-.footer-bottom { margin-top: var(--sp-7); padding-top: var(--sp-5); border-top: 1px solid rgba(255,255,255,0.15); display: flex; justify-content: space-between; gap: var(--sp-4); flex-wrap: wrap; color: #8F9DB8; }
+.footer-bottom { margin-top: var(--sp-7); padding-top: var(--sp-5); border-top: 1px solid rgba(255,255,255,0.15); display: flex; justify-content: space-between; gap: var(--sp-4); flex-wrap: wrap; color: #A9B6CE; }
 
 /* ---------- 13. 메인: 집중 홍보 ---------- */
-.promo { background: var(--ink); color: var(--white); position: relative; overflow: hidden; }
+.promo { background: var(--deep); color: var(--white); position: relative; overflow: hidden; }
 .promo__grid { display: grid; grid-template-columns: minmax(0, 1fr) 22rem; gap: var(--sp-7); }
 .promo__main { min-width: 0; }
 .promo__inner { display: grid; grid-template-columns: 1fr; gap: var(--sp-4); padding-block: var(--sp-5) var(--sp-4); }
@@ -325,7 +327,7 @@ li[id^="course-"]:target .course-card, .session:target, .route__stop:target .rou
 .promo__panel[hidden] { display: none; }
 .promo__kicker { display: inline-flex; gap: var(--sp-2); align-items: center; font-size: var(--fs-sm); font-weight: 600; color: #9FD3C5; margin-bottom: var(--sp-2); }
 .promo h1, .promo h2.promo__title { color: var(--white); font-size: clamp(2rem, 1.4rem + 1.8vw, 2.75rem); line-height: 1.22; }
-.promo__lead { margin-top: var(--sp-3); color: #DCE2EE; font-size: var(--fs-md); line-height: 1.65; max-width: 34em; }
+.promo__lead { margin-top: var(--sp-3); color: #E6EBF3; font-size: var(--fs-md); line-height: 1.65; max-width: 34em; }
 .promo__meta { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-5); margin-top: var(--sp-5); font-size: var(--fs-sm); color: #C9D2E3; }
 .promo__meta b { color: var(--white); font-weight: 700; margin-left: var(--sp-1); }
 .promo .btn-row { margin-top: var(--sp-4); }
@@ -338,7 +340,7 @@ li[id^="course-"]:target .course-card, .session:target, .route__stop:target .rou
 .promo-tabs button:hover { color: var(--white); }
 /* 단체 의뢰: 홍보 오른쪽 열 */
 .promo__aside { display: grid; align-content: center; gap: var(--sp-3); padding-block: var(--sp-5); }
-.promo .request { padding: var(--sp-4) var(--sp-5); background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.16); border-top: 3px solid var(--verdigris); }
+.promo .request { padding: var(--sp-4) var(--sp-5); background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); border-top: 3px solid var(--verdigris); }
 .promo .request h2 { color: var(--white); font-size: var(--fs-md); line-height: 1.4; }
 .promo .request p { margin-top: var(--sp-2); font-size: var(--fs-sm); color: #C9D2E3; line-height: 1.6; }
 .promo .request .request__scope { color: #9FD3C5; font-weight: 600; }
@@ -366,7 +368,7 @@ li[id^="course-"]:target .course-card, .session:target, .route__stop:target .rou
 .promo .route--h .route__stop:nth-child(6) .route__dot { animation-delay: .9s; }
 
 /* 산책 순서: 한 줄 끝에서 돌아 나오는 길(왼→오, 오→왼) */
-.snake { --row: 4.75rem; --snake-line: #989FAC; position: relative; }
+.snake { --row: 4.75rem; --snake-line: #A0ADC4; position: relative; }
 .route--snake { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: var(--row) var(--row); }
 /* 돌아 나오는 곡선은 오른쪽 끝에 두어 3·4번 이름과 겹치지 않게 */
 .route--snake::before, .route--snake::after { content: ""; position: absolute; left: calc(100% / 6); right: calc(var(--row) / 2); height: 3px; background: var(--snake-line); }
@@ -436,16 +438,16 @@ li[id^="course-"]:target .course-card, .session:target, .route__stop:target .rou
 .video:hover .video__title { color: var(--verdigris-dark); text-decoration: underline; }
 .play { position: absolute; top: 50%; left: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; background: rgba(27,42,71,0.85); display: grid; place-items: center; }
 
-.blog-band { background: var(--verdigris-dark); color: var(--white); padding-block: var(--sp-7); }
+.blog-band { background: var(--verdigris); color: var(--white); padding-block: var(--sp-7); }
 .blog-band__head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--sp-4); margin-bottom: var(--sp-5); }
 .blog-band h2 { color: var(--white); font-size: var(--fs-lg); }
-.blog-band__head a { color: #D3E8E1; font-size: var(--fs-sm); }
+.blog-band__head a { color: #F5FAF8; font-size: var(--fs-sm); }
 .blog-links { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid rgba(255,255,255,0.3); }
 .blog-links li + li { border-left: 1px solid rgba(255,255,255,0.18); }
 .blog-links a { display: block; height: 100%; padding: var(--sp-4) var(--sp-4) var(--sp-2); text-decoration: none; }
 .blog-links li:first-child a { padding-left: 0; }
 .blog-links b { display: block; font-family: var(--font-serif); font-size: var(--fs-md); color: var(--white); }
-.blog-links span { display: block; margin-top: var(--sp-1); font-size: var(--fs-sm); color: #D3E8E1; line-height: 1.55; }
+.blog-links span { display: block; margin-top: var(--sp-1); font-size: var(--fs-sm); color: #F5FAF8; line-height: 1.55; }
 .blog-links a:hover b { text-decoration: underline; }
 @media (max-width: 860px) {
   .blog-links { grid-template-columns: 1fr 1fr; }
