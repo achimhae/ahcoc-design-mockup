@@ -8,7 +8,7 @@
 <meta name="claude:search" content="남북역사문화교류협회 홈페이지 개편 디자인 시안. 메인 화면과 강좌·기행·근대사 산책·해설사 양성·공고·문의 양식 화면을 실제처럼 눌러 볼 수 있는 검토용 웹페이지. 연한 바탕에 동선선으로 산책 순서를 그린 첫 화면이 특징. 색상 비교안 3가지(청자·쪽빛·단청)가 있음.">
 <meta name="description" content="서울 근대사 산책, 역사 강좌, 역사기행, 기행 해설사 양성. 남북역사문화교류협회(역문협)">
 <link rel="icon" href="../assets/img/favicon-180.png">
-<link rel="stylesheet" href="../assets/site.css?v=16">
+<link rel="stylesheet" href="../assets/site.css?v=17">
 <link rel="stylesheet" href="../assets/theme-b.css">
 <script src="../assets/site.js?v=4" defer></script>
 </head>
@@ -21,48 +21,21 @@
 
   <!-- 1. 매 시기 집중 홍보 -->
   <section class="promo" aria-labelledby="promo-heading">
-    <h2 id="promo-heading" class="visually-hidden">지금 신청할 수 있는 사업</h2>
+    <h2 id="promo-heading" class="visually-hidden">새 행사 안내</h2>
     <div class="container promo__grid">
       <div class="promo__main">
-      <!-- 운영 시: 이 영역은 블록 ahcoc/event-banner가 그림. 메인 배너 노출이 켜져 있고 오늘이 노출 기간 안인 행사 글을
-           순서대로 최대 3건 불러와 패널과 탭을 만듦. 링크는 행사 글 주소, 탭 이름은 행사 글의 '탭 이름' 항목.
-           대상이 없으면 기본 배너 1건. 자세한 규칙: docs/메인배너_행사페이지_운영방안.md -->
+      <!-- 운영 시: 이 영역은 블록 ahcoc/event-banner가 그림. 메인 배너 노출이 켜진 행사 글 중 가장 최근에 발행한 1건을 보여 줌.
+           새 행사를 발행하면 즉시 교체되고 이전 행사는 메인에서 내려감(행사 글은 지난 행사 목록에 1년간 남음).
+           링크는 행사 글 주소. 대상이 없으면 기본 배너. 자세한 규칙: docs/메인배너_행사페이지_운영방안.md -->
 
-      <div class="promo__panel" id="promo-walk" role="tabpanel" aria-labelledby="tab-walk">
-        <!-- 배너 이미지 자리: PC 1200×520, 모바일 720×720. 이미지 전체가 링크 -->
-        <a class="promo-banner" href="walk.html">
-          <picture>
-            <source media="(max-width: 700px)" srcset="../assets/img/banners/walk-m.svg" width="720" height="720">
-            <img src="../assets/img/banners/walk-pc.svg" width="1200" height="520" alt="서울 근대사 산책 2027 봄. 3월 첫째 주부터 매주 한 코스, 근대사가 바뀐 자리를 해설사와 함께 걷습니다. 일정과 신청 보기" fetchpriority="high">
-          </picture>
-        </a>
-      </div>
-
-      <div class="promo__panel" id="promo-lecture" role="tabpanel" aria-labelledby="tab-lecture" hidden>
-        <!-- 배너 이미지 자리: PC 1200×520, 모바일 720×720. 이미지 전체가 링크 -->
-        <a class="promo-banner" href="lecture-war.html">
-          <picture>
-            <source media="(max-width: 700px)" srcset="../assets/img/banners/lecture-m.svg" width="720" height="720">
-            <img src="../assets/img/banners/lecture-pc.svg" width="1200" height="520" alt="전쟁사 강좌. 5월 매주 화요일 저녁 7시, 수강료 없음. 외세에 맞선 네 번의 싸움을 저녁 강의로 살펴봅니다. 강좌 안내 보기" loading="lazy">
-          </picture>
-        </a>
-      </div>
-
-      <div class="promo__panel" id="promo-trip" role="tabpanel" aria-labelledby="tab-trip" hidden>
-        <!-- 배너 이미지 자리: PC 1200×520, 모바일 720×720. 이미지 전체가 링크 -->
-        <a class="promo-banner" href="trip-goguryeo.html">
-          <picture>
-            <source media="(max-width: 700px)" srcset="../assets/img/banners/trip-m.svg" width="720" height="720">
-            <img src="../assets/img/banners/trip-pc.svg" width="1200" height="520" alt="고구려 역사기행. 6월 10일부터 14일까지 4박 5일, 30명. 고구려의 도읍과 국경 산성을 찾아갑니다. 기행 일정 보기" loading="lazy">
-          </picture>
-        </a>
-      </div>
-
-      <div class="promo-tabs" role="tablist" aria-label="집중 홍보 사업">
-        <button type="button" role="tab" id="tab-walk" aria-controls="promo-walk" aria-selected="true"><b>서울 근대사 산책</b>3~4월</button>
-        <button type="button" role="tab" id="tab-lecture" aria-controls="promo-lecture" aria-selected="false" tabindex="-1"><b>전쟁사 강좌</b>5월</button>
-        <button type="button" role="tab" id="tab-trip" aria-controls="promo-trip" aria-selected="false" tabindex="-1"><b>고구려 역사기행</b>6월</button>
-      </div>
+      <!-- 배너 이미지 자리: PC 1200×520, 모바일 720×720. 이미지 전체가 링크 -->
+      <a class="promo-banner" href="walk.html">
+        <picture>
+          <source media="(max-width: 700px)" srcset="../assets/img/banners/walk-m.svg" width="720" height="720">
+          <img src="../assets/img/banners/walk-pc.svg" width="1200" height="520" alt="서울 근대사 산책 2027 봄. 3월 첫째 주부터 매주 한 코스, 근대사가 바뀐 자리를 해설사와 함께 걷습니다. 일정과 신청 보기" fetchpriority="high">
+        </picture>
+      </a>
+      <p class="promo__more"><a href="events.html">지난 행사 보기</a></p>
       </div>
 
       <!-- 단체 의뢰 안내: 집중 홍보와 같은 줄에 고정 -->

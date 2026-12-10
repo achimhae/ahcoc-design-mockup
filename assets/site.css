@@ -579,3 +579,26 @@ li[id^="course-"]:target .course-card, .session:target, .route__stop:target .rou
 .page-head__visual { margin: 0; border: 1px solid var(--line); background: var(--white); line-height: 0; }
 .page-head__visual img { width: 100%; height: auto; display: block; }
 @media (max-width: 900px) { .page-head--event .container { grid-template-columns: 1fr; } .page-head__visual { order: -1; } }
+
+/* ---------- 메인 배너 아래 지난 행사 링크 ---------- */
+.promo__more { margin: var(--sp-2) 0 0; text-align: right; font-size: var(--fs-sm); }
+.promo__more a { color: var(--verdigris-dark); text-underline-offset: 3px; }
+
+/* ---------- 행사 목록 (최신순, 1년 보관) ---------- */
+.event-filter { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.event-filter button { font: inherit; font-size: var(--fs-sm); border: 1px solid var(--line); background: var(--white); color: var(--ink); padding: 6px 14px; cursor: pointer; }
+.event-filter button[aria-pressed="true"] { border-color: var(--verdigris); background: var(--verdigris-soft); color: var(--verdigris-dark); font-weight: 700; }
+.event-list { list-style: none; margin: var(--sp-5) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: var(--sp-6) var(--sp-5); }
+.event-card a { display: flex; flex-direction: column; gap: var(--sp-2); color: inherit; text-decoration: none; }
+.event-card img, .event-card__text { width: 100%; aspect-ratio: 1200 / 520; border: 1px solid var(--line); background: var(--white); }
+.event-card img { height: auto; display: block; }
+.event-card__text { display: flex; flex-direction: column; justify-content: center; gap: 4px; padding: 0 var(--sp-5); background: var(--mist); color: var(--muted); font-size: var(--fs-sm); box-sizing: border-box; }
+.event-card__text b { font-family: var(--font-serif); font-size: 1.25rem; color: var(--ink); }
+.event-card__meta { font-size: var(--fs-sm); color: var(--muted); display: flex; align-items: center; gap: var(--sp-2); flex-wrap: wrap; }
+.event-card__badge { background: var(--verdigris); color: var(--white); font-weight: 700; padding: 1px 8px; font-size: 12px; }
+.event-card > a > b { font-size: 1.25rem; color: var(--ink); }
+.event-card a:hover > b { text-decoration: underline; text-underline-offset: 4px; }
+.event-card a:focus-visible { outline: 3px solid var(--ochre); outline-offset: 4px; }
+.event-card__when { font-size: var(--fs-sm); color: var(--ink); }
+.event-card--now img { border-color: var(--verdigris); }
+.event-note { margin-top: var(--sp-6); font-size: var(--fs-sm); color: var(--muted); }
