@@ -581,8 +581,6 @@ li[id^="course-"]:target .course-card, .session:target, .route__stop:target .rou
 @media (max-width: 900px) { .page-head--event .container { grid-template-columns: 1fr; } .page-head__visual { order: -1; } }
 
 /* ---------- 메인 배너 아래 지난 행사 링크 ---------- */
-.promo__more { margin: var(--sp-2) 0 0; text-align: right; font-size: var(--fs-sm); }
-.promo__more a { color: var(--verdigris-dark); text-underline-offset: 3px; }
 
 /* ---------- 행사 목록 (최신순, 1년 보관) ---------- */
 .event-filter { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
