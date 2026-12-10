@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720" role="img" aria-label="북녘 문화유산 사진전">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6E3EF"/><stop offset="1" stop-color="#F7F6FA"/></linearGradient></defs>
+  <rect width="720" height="720" fill="url(#g)"/>
+  <path d="M0 720 L0 450 L0 468 L40 450 L80 468 L120 450 L160 468 L200 450 L240 468 L280 450 L320 468 L360 450 L400 468 L440 450 L480 468 L520 450 L560 468 L600 450 L640 468 L680 450 L720 468 L720 720 Z" fill="#5B5486" opacity="0.07"/>
+  <text x="56" y="130" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="24" font-weight="600" fill="#5B5486">4월 1일 ~ 30일 · 관람 무료</text>
+  <text x="56" y="230" font-family="'Gowun Batang','Noto Serif KR','Nanum Myeongjo','Batang',serif" font-size="64" font-weight="700" fill="#1B2A47">북녘 문화유산 사진전</text>
+  <text x="56" y="290" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="25" fill="#3A4558">남북 공동 조사로 기록한 문화유산을 사진으로 봅니다</text>
+  <rect x="56" y="336" width="250" height="54" fill="#5B5486"/>
+  <text x="181.0" y="371" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">전시 안내 보기</text>
+  <line x1="70" y1="540" x2="650" y2="540" stroke="#5B5486" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="70.0" cy="540" r="13" fill="#C58B2C" stroke="#C58B2C" stroke-width="4"/>
+  <text x="70.0" y="580" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">고구려 고분</text>
+  <circle cx="263.3" cy="540" r="13" fill="#FFFFFF" stroke="#5B5486" stroke-width="4"/>
+  <text x="263.3" y="580" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">개성 만월대</text>
+  <circle cx="456.7" cy="540" r="13" fill="#FFFFFF" stroke="#5B5486" stroke-width="4"/>
+  <text x="456.7" y="580" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">평양 대동문</text>
+  <circle cx="650.0" cy="540" r="13" fill="#FFFFFF" stroke="#5B5486" stroke-width="4"/>
+  <text x="650.0" y="580" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#1B2A47" text-anchor="middle">묘향산</text>
+  <text x="702" y="704" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" fill="#5A6476" text-anchor="end" opacity="0.8">배너 이미지 예시 720×720</text>
+</svg>
