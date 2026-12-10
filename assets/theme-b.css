@@ -1,0 +1,12 @@
+/* 색상 B안 · 쪽빛: 강조색을 쪽빛(남청)으로, 자료실 띠는 따뜻한 회색 */
+:root {
+  --verdigris: #34589C;
+  --verdigris-dark: #27447A;
+  --verdigris-soft: #E7EDF8;
+  --mist: #F1F4FA;
+  --celadon: #EEEBE6;
+  --stone: #F4F5F7;
+  --route-line: #9FB1D3;
+  --promo-line: #D8DFEC;
+  --band-line: #D9D3CA;
+}

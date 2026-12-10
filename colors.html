@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>색상 비교안 — 남북역사문화교류협회 (디자인 시안)</title>
+<link rel="icon" href="assets/img/favicon-180.png">
+<link rel="stylesheet" href="assets/site.css?v=13">
+<script src="assets/site.js?v=4" defer></script>
+<style>
+  .cmp { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-5); }
+  @media (max-width: 960px) { .cmp { grid-template-columns: 1fr; } }
+  .cmp__item { border: 1px solid var(--line); background: var(--white); display: flex; flex-direction: column; }
+  .cmp__hero { padding: var(--sp-5); border-bottom: 1px solid var(--line); }
+  .cmp__hero h2 { font-size: var(--fs-lg); color: #1B2A47; }
+  .cmp__hero p { margin-top: var(--sp-2); font-size: var(--fs-sm); color: #586172; line-height: 1.6; }
+  .cmp__mini { display: flex; gap: var(--sp-2); margin-top: var(--sp-4); align-items: center; }
+  .cmp__btn { display: inline-block; padding: 6px 12px; color: #fff; font-size: var(--fs-xs); font-weight: 700; }
+  .cmp__card { display: inline-block; padding: 6px 12px; background: #fff; border: 1px solid; border-top-width: 3px; font-size: var(--fs-xs); }
+  .cmp__dot { width: 14px; height: 14px; border-radius: 50%; background: #C58B2C; }
+  .cmp__sw { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); }
+  .cmp__sw li { font-size: var(--fs-xs); color: #586172; padding: var(--sp-2); }
+  .cmp__sw span { display: block; height: 44px; border: 1px solid rgba(27,42,71,0.12); margin-bottom: 4px; }
+  .cmp__go { margin-top: auto; padding: var(--sp-4) var(--sp-5); border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: var(--sp-3); align-items: center; }
+  .cmp__go code { font-size: var(--fs-xs); color: #586172; word-break: break-all; }
+</style>
+</head>
+<body data-section="home">
+<div id="site-header"></div>
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h1 style="font-size:var(--fs-xl)">색상 비교안</h1><p>구성과 글자는 같고 색만 다릅니다. 각 안의 주소를 열면 모든 화면을 그 색으로 볼 수 있고, 화면 맨 위 띠에서 다른 안으로 바로 넘어갈 수 있습니다.</p></div>
+      <div class="cmp">
+
+        <article class="cmp__item">
+          <div class="cmp__hero" style="background:#EDF2F6">
+            <h2>A안 · 청자</h2>
+            <p>청회색 안개 바탕에 청자빛 녹청을 강조색으로. 차분하고 맑은 인상.</p>
+            <div class="cmp__mini"><span class="cmp__btn" style="background:#2E7D6B">신청 보기</span><span class="cmp__card" style="border-color:#D3DCE5;border-top-color:#2E7D6B">문의 패널</span><span class="cmp__dot"></span></div>
+          </div>
+          <ul class="cmp__sw">
+            <li><span style="background:#2E7D6B"></span>강조 #2E7D6B</li>
+            <li><span style="background:#EDF2F6"></span>첫 화면 #EDF2F6</li>
+            <li><span style="background:#E4EFEA"></span>자료실 띠 #E4EFEA</li>
+            <li><span style="background:#F3F4F6"></span>푸터 #F3F4F6</li>
+          </ul>
+          <div class="cmp__go"><a class="btn btn--primary btn--sm" style="background:#2E7D6B" href="color-a/index.html">A안 보기</a><code>…/ahcoc-design-mockup/color-a/</code></div>
+        </article>
+
+        <article class="cmp__item">
+          <div class="cmp__hero" style="background:#F1F4FA">
+            <h2>B안 · 쪽빛</h2>
+            <p>푸른 기가 도는 흰 바탕에 쪽빛(남청)을 강조색으로, 자료실 띠는 따뜻한 회색. 단정하고 공적인 인상.</p>
+            <div class="cmp__mini"><span class="cmp__btn" style="background:#34589C">신청 보기</span><span class="cmp__card" style="border-color:#D8DFEC;border-top-color:#34589C">문의 패널</span><span class="cmp__dot"></span></div>
+          </div>
+          <ul class="cmp__sw">
+            <li><span style="background:#34589C"></span>강조 #34589C</li>
+            <li><span style="background:#F1F4FA"></span>첫 화면 #F1F4FA</li>
+            <li><span style="background:#EEEBE6"></span>자료실 띠 #EEEBE6</li>
+            <li><span style="background:#F4F5F7"></span>푸터 #F4F5F7</li>
+          </ul>
+          <div class="cmp__go"><a class="btn btn--primary btn--sm" style="background:#34589C" href="color-b/index.html">B안 보기</a><code>…/ahcoc-design-mockup/color-b/</code></div>
+        </article>
+
+        <article class="cmp__item">
+          <div class="cmp__hero" style="background:#F6F3F0">
+            <h2>C안 · 단청</h2>
+            <p>따뜻한 회백 바탕에 차분한 단청 주홍을 강조색으로, 자료실 띠는 연한 쑥색. 전통적이면서 온기 있는 인상.</p>
+            <div class="cmp__mini"><span class="cmp__btn" style="background:#9E3D30">신청 보기</span><span class="cmp__card" style="border-color:#E4DCD5;border-top-color:#9E3D30">문의 패널</span><span class="cmp__dot"></span></div>
+          </div>
+          <ul class="cmp__sw">
+            <li><span style="background:#9E3D30"></span>강조 #9E3D30</li>
+            <li><span style="background:#F6F3F0"></span>첫 화면 #F6F3F0</li>
+            <li><span style="background:#E7EEE9"></span>자료실 띠 #E7EEE9</li>
+            <li><span style="background:#F2F2F1"></span>푸터 #F2F2F1</li>
+          </ul>
+          <div class="cmp__go"><a class="btn btn--primary btn--sm" style="background:#9E3D30" href="color-c/index.html">C안 보기</a><code>…/ahcoc-design-mockup/color-c/</code></div>
+        </article>
+
+      </div>
+      <p style="margin-top:var(--sp-5);font-size:var(--fs-sm);color:#586172">세 안 모두 제목 글자는 먹남 #1B2A47, 현재 단계 표시는 황토 #C58B2C로 같습니다. 글자 대비는 모두 웹 접근성 기준(4.5:1) 이상입니다.</p>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>

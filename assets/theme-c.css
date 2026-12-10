@@ -1,0 +1,12 @@
+/* 색상 C안 · 단청: 강조색을 차분한 단청 주홍으로, 첫 화면은 따뜻한 회백, 자료실 띠는 연한 쑥색 */
+:root {
+  --verdigris: #9E3D30;
+  --verdigris-dark: #7F2F25;
+  --verdigris-soft: #F7E8E4;
+  --mist: #F6F3F0;
+  --celadon: #E7EEE9;
+  --stone: #F2F2F1;
+  --route-line: #D9A89F;
+  --promo-line: #E4DCD5;
+  --band-line: #CBD9CF;
+}

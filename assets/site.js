@@ -4,6 +4,10 @@
 (function () {
   "use strict";
 
+  // 색상 비교안(color-a/ 등 하위 폴더)에서도 같은 파일을 쓰도록, 이 스크립트 위치를 기준으로 경로를 만듦
+  var SCRIPT = document.currentScript;
+  var BASE = SCRIPT ? SCRIPT.src.replace(/assets\/site\.js(\?.*)?$/, "") : "";
+
   var NAV = [
     { label: "역문협 소개", href: "#", sub: [
       ["남북역사문화교류협회 소개", "#"], ["이사장 인사말", "#"], ["창립선언문", "#"],
@@ -27,7 +31,7 @@
 
   /* 기존 홈페이지 로고 그대로 사용(ahcoc.org/wp-content/uploads/2020/10/463logo.png) */
   var LOGO =
-    '<img class="brand__logo" src="assets/img/logo-463.png" width="231" height="34" alt="남북역사문화교류협회">';
+    '<img class="brand__logo" src="' + BASE + 'assets/img/logo-463.png" width="231" height="34" alt="남북역사문화교류협회">';
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]; }); }
 
@@ -44,7 +48,7 @@
 
   function header(current) {
     return '<a class="skip-link" href="#main">본문 바로가기</a>' +
-      '<div class="draft-ribbon">디자인 시안입니다. 사진은 협회 보유 사진으로, 「추후 안내」 항목은 확정 내용으로 바뀝니다. <a href="index.html">메인</a> · <a href="design-system.html">디자인 기준·화면 목록</a></div>' +
+      '<div class="draft-ribbon">디자인 시안입니다. 사진은 협회 보유 사진으로, 「추후 안내」 항목은 확정 내용으로 바뀝니다. <a href="index.html">메인</a> · <a href="design-system.html">디자인 기준·화면 목록</a> · <a href="' + BASE + 'colors.html">색상 비교안</a></div>' +
       '<header class="site-header"><div class="container site-header__inner">' +
       '<a class="brand" href="index.html">' + LOGO + '</a>' +
       '<nav class="gnb" aria-label="주 메뉴"><ul class="gnb__list" id="gnb-list">' + buildNav(current) + "</ul>" +
@@ -56,7 +60,7 @@
   function footer() {
     return '<footer class="site-footer"><div class="container">' +
       '<div class="footer-grid">' +
-      '<div><p class="footer-brand"><img class="footer-brand__mark" src="assets/img/favicon-180.png" width="36" height="36" alt="">남북역사문화교류협회</p>' +
+      '<div><p class="footer-brand"><img class="footer-brand__mark" src="' + BASE + 'assets/img/favicon-180.png" width="36" height="36" alt="">남북역사문화교류협회</p>' +
       '<dl class="footer-info">' +
       "<dt>주소</dt><dd>(03131) 서울 종로구 율곡로6길 36(운니동 65-1) 월드오피스텔 206호</dd>" +
       '<dt>전화</dt><dd><a href="tel:0220882026">02-2088-2026</a> · 팩스 02-2088-2029</dd>' +

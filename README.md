@@ -7,6 +7,11 @@
 ## 보는 방법
 
 - 웹 주소(로그인 없이 누구나): https://achimhae.github.io/ahcoc-design-mockup/ — GitHub Pages 정적 호스팅, 저장소 https://github.com/achimhae/ahcoc-design-mockup (공개). 검색 노출은 막아 둠(noindex, robots.txt)
+- 색상 비교안(구성은 같고 색만 다름): 비교 화면 https://achimhae.github.io/ahcoc-design-mockup/colors.html
+  - A안 청자: https://achimhae.github.io/ahcoc-design-mockup/color-a/
+  - B안 쪽빛: https://achimhae.github.io/ahcoc-design-mockup/color-b/ (`assets/theme-b.css`)
+  - C안 단청: https://achimhae.github.io/ahcoc-design-mockup/color-c/ (`assets/theme-c.css`)
+  - 세 폴더는 `python tools/build_colors.py`로 루트 화면을 복사해 만든 것이라 직접 고치지 않음. 루트 화면이나 `assets/`를 고친 뒤 이 스크립트를 다시 돌리고 올림
 - 고친 내용을 올릴 때: 이 폴더에서 `git add -A`, `git commit`, `git push` 하면 1~2분 뒤 웹 주소에 반영됨
 - `index.html`을 브라우저로 열면 됨. 웹폰트(고운바탕, 프리텐다드)를 인터넷에서 불러오므로 인터넷 연결이 필요함
 - 로컬 서버로 볼 때: `python -m http.server 8640 --directory 디자인_시안` 후 `http://localhost:8640`
