@@ -11,21 +11,22 @@
   var NAV = [
     { label: "역문협 소개", href: "about.html", key: "about", sub: [
       ["남북역사문화교류협회 소개", "about.html"], ["이사장 인사말", "#"], ["창립선언문", "#"],
-      ["역문협 사람들", "#"], ["찾아오시는 길", "#"] ] },
+      ["역문협 사람들", "#"], ["찾아오시는 길", "location.html"] ] },
     { label: "사업소개(2027)", href: "lecture-war.html", key: "program", sub: [
-      ["단체 프로그램 안내", "programs.html"], ["전쟁사 강좌(상반기)", "lecture-war.html"], ["백제사 강좌(하반기)", "#"],
+      ["단체 프로그램 안내", "programs.html"], ["전쟁사 강좌(상반기)", "lecture-war.html"], ["백제사 강좌(하반기)", "lecture-baekje.html"],
       ["서울근대사 산책", "walk.html"], ["고구려역사기행", "trip-goguryeo.html"],
-      ["갑오농민전쟁 기행", "#"], ["강화역사기행", "#"] ] },
+      ["갑오농민전쟁 기행", "trip-donghak.html"], ["강화역사기행", "trip-ganghwa.html"] ] },
     { label: "서울 근대사 산책", href: "walk.html", key: "walk", sub: [
-      ["산책 소개", "walk.html"], ["북촌 사람들 이야기", "#"], ["갑신정변의 길", "walk-gapsin.html"],
-      ["대한제국의 길", "#"], ["갑오개혁의 길", "#"], ["침략의 길", "#"], ["민중이 외친 자주의 길", "#"] ] },
+      ["산책 소개", "walk.html"], ["북촌 사람들 이야기", "walk-bukchon.html"], ["갑신정변의 길", "walk-gapsin.html"],
+      ["대한제국의 길", "walk-daehan.html"], ["갑오개혁의 길", "walk-gabo.html"], ["침략의 길", "walk-chimryak.html"], ["민중이 외친 자주의 길", "walk-jaju.html"] ] },
     { label: "기행 해설사 양성", href: "guide-training.html", key: "guide", sub: [
       ["해설사 양성과정 안내", "guide-training.html"], ["근대사 산책 해설사", "#"],
       ["항쟁사 기행 해설사", "#"], ["문화사 기행 해설사", "#"] ] },
-    { label: "역사 돋보기", href: "#", sub: [
-      ["쟁점 1", "#"], ["쟁점 2", "#"], ["쟁점 3", "#"], ["쟁점 4", "#"], ["질문과 답변", "#"] ] },
-    { label: "커뮤니티", href: "#", key: "community", sub: [
-      ["공지사항", "#"], ["활동소식", "#"], ["지역활동", "#"], ["문의사항", "request.html"] ] },
+    { label: "역사 돋보기", href: "index.html#col-lens", sub: [
+      ["조선500년(민플러스 연재)", "https://www.minplusnews.com/news/articleList.html?sc_sub_section_code=S2N108&view_type=sm"],
+      ["과학문화사(민플러스 연재)", "https://www.minplusnews.com/news/articleList.html?sc_sub_section_code=S2N113&view_type=sm"] ] },
+    { label: "커뮤니티", href: "news.html", key: "community", sub: [
+      ["공지사항", "#"], ["활동소식", "news.html"], ["지역활동", "#"], ["문의사항", "request.html"] ] },
     { label: "공고", href: "notice.html", key: "notice" }
   ];
 
@@ -40,7 +41,8 @@
       var isCur = item.key && item.key === current;
       var sub = item.sub ? '<ul class="gnb__sub">' + item.sub.map(function (s) {
         var pending = s[1] === "#";
-        return '<li><a href="' + s[1] + '"' + (pending ? ' class="is-pending" title="시안에서 만들지 않은 화면"' : "") + ">" + esc(s[0]) + "</a></li>";
+        var ext = /^https?:/.test(s[1]);
+        return '<li><a href="' + esc(s[1]) + '"' + (ext ? ' rel="noopener"' : "") + (pending ? ' class="is-pending" title="시안에서 만들지 않은 화면"' : "") + ">" + esc(s[0]) + "</a></li>";
       }).join("") + "</ul>" : "";
       return '<li class="gnb__item"><a class="gnb__link" href="' + item.href + '"' + (isCur ? ' aria-current="page"' : "") + ">" + esc(item.label) + "</a>" + sub + "</li>";
     }).join("");
@@ -70,7 +72,7 @@
       '<div><h2>바로가기</h2><ul class="footer-links">' +
       '<li><a href="notice.html">공고(결산서류·기부금 활용실적)</a></li>' +
       '<li><a href="request.html">해설사 파견·교육 문의</a></li>' +
-      '<li><a href="#">찾아오시는 길</a></li>' +
+      '<li><a href="location.html">찾아오시는 길</a></li>' +
       '<li><a href="#">개인정보 처리방침</a></li></ul></div>' +
       '<div><h2>역문협 채널</h2><ul class="footer-links">' +
       '<li><a href="https://blog.naver.com/ahcoc2018" rel="noopener">블로그(자료실·소식지 「우리역사산책」)</a></li>' +

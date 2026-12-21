@@ -687,3 +687,23 @@ li[id^="card-"]:target .course-card, .walk-sched tr:target th, .session:target, 
 @media (max-width: 700px) { .timeline li { grid-template-columns: 1fr; gap: var(--sp-2); } }
 .about-quote { margin: var(--sp-6) 0 0; padding: var(--sp-5) var(--sp-6); background: var(--white); border-left: 4px solid var(--ochre); font-family: var(--font-serif); font-size: var(--fs-lg); color: var(--ink); line-height: 1.6; }
 .about-quote cite { display: block; margin-top: var(--sp-2); font-family: var(--font-sans); font-style: normal; font-size: var(--fs-sm); color: var(--muted); }
+
+/* 초안 표시(실무진 확인 전 내용) */
+.draft-tag { display: inline-block; margin-left: var(--sp-2); padding: 1px 8px; border: 1px dashed var(--ochre); border-radius: 999px; font-size: var(--fs-xs); font-weight: 600; color: var(--muted); vertical-align: middle; white-space: nowrap; }
+/* 넓은 화면에서 세로 동선을 두 열로(강좌 회차·답사지) */
+@media (min-width: 900px) {
+  .route--cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--sp-7); }
+  .route--cols::before { display: none; }
+  .route--cols .route__stop { padding-bottom: var(--sp-5); border-left: 3px solid var(--verdigris-soft); margin-left: 11px; padding-left: 37px; }
+  .route--cols .route__dot { left: -14px; }
+}
+/* 활동소식 카드 목록 */
+.news-cards { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-6) var(--sp-5); border-top: 2px solid var(--ink); padding-top: var(--sp-6); }
+.news-card { display: grid; gap: var(--sp-2); color: inherit; text-decoration: none; }
+.news-card img, .news-card .ph { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: var(--sp-2); }
+.news-card__cat { font-size: var(--fs-xs); font-weight: 700; color: var(--verdigris-dark); }
+.news-card__title { font-size: var(--fs-md); line-height: 1.45; }
+.news-card time { font-size: var(--fs-sm); color: var(--muted); }
+.news-card:hover .news-card__title, .news-card:focus-visible .news-card__title { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 900px) { .news-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .news-cards { grid-template-columns: 1fr; } }
