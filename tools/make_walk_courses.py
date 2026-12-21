@@ -48,7 +48,8 @@ COURSES = {
                ("정동길", "정동제일교회, 배재학당 등 근대 학교·교회와 각국 공사관이 모였던 길"),
                ("옛 러시아공사관", "1896년 아관파천 때 고종이 1년 동안 머문 곳. 지금은 탑만 남았다"),
                ("중명전", "1905년 을사늑약이 강제로 맺어진 곳. 고종이 헤이그 특사를 보내 국제사회에 알리려 했다")],
-        photos=["덕수궁 중화전", "옛 러시아공사관 탑", "중명전"],
+        photos=["덕수궁", "옛 러시아공사관 탑", "중명전"],
+        photo_imgs={0: ("assets/img/walk/walk-2025-deoksugung.jpg", 506, "지난 산책 참가자들이 덕수궁 붉은 벽돌 전각 앞에서 찍은 단체 사진", "덕수궁에서 (지난 산책)")},
     ),
     "walk-gabo.html": dict(
         no=4, when="10월 23일(금) 오후 2시", start="경복궁 광화문", hours="약 2시간",
@@ -62,7 +63,10 @@ COURSES = {
                ("수정전", "1894년 군국기무처가 자리 잡고 갑오개혁의 법령을 의결한 곳"),
                ("함화당·집경당", "경복궁 북쪽에 남은 전각. 일제강점기 궁궐 전각이 헐리고 팔려 나간 수난을 살펴본다"),
                ("건청궁", "고종이 궁 안에 지은 궁. 1887년 처음 전등을 켠 곳이자 1895년 을미사변으로 명성황후가 시해된 곳")],
-        photos=["경복궁 수정전", "함화당·집경당", "건청궁 곤녕합"],
+        photos=["경복궁", "함화당·집경당", "건청궁 곤녕합"],
+        photo_imgs={0: ("assets/img/walk/walk-2025-gyeongbokgung.jpg", 506, "경복궁 전각 앞에서 해설사의 설명을 듣는 산책 참가자들", "경복궁에서 해설 듣기 (지난 산책)")},
+        voice=("궁궐만 밝히던 전기는 조선의 앞날을 밝히지 못했습니다. 민중이 진정 바라는 것을 외면한 채, 보여 주기식 ‘개화’에 불과했습니다.",
+               "나라가 위기에 빠졌을 때, 타협과 굴종뿐인 외교 앞에서 우리는 어떤 선택을 해야 하는가?"),
     ),
     "walk-chimryak.html": dict(
         no=5, when="10월 24일(토) 오후 2시", start="남산골 한옥마을", hours="약 2시간",
@@ -77,6 +81,8 @@ COURSES = {
                ("통감부 터", "1906년 이토 히로부미가 초대 통감으로 부임해 대한제국의 내정을 장악한 통감부 자리"),
                ("조선신궁 터", "1925년 남산 중턱에 세운 조선신궁 자리. 지금은 안중근의사기념관과 백범광장이 있다")],
         photos=["통감관저 터 기억의 터", "거꾸로 세운 동상 표석", "조선신궁 터"],
+        voice=("남산 조선신궁을 오르던 길은 누군가에게는 출세의 길, 누군가에게는 수치스러움의 길이었습니다. 우리는 이제 분노를 더해 이 길을 걷습니다. 수동적인 ‘국치’가 아닌, 주체적으로 분노하는 ‘침략의 길’로 이름 붙였습니다.",
+               "기억하지 못하는 역사는 되풀이됩니다. 부끄러운 역사를 잊지 않고 우리 역사의 주인공이 되어야 합니다."),
     ),
     "walk-jaju.html": dict(
         no=6, when="10월 25일(일) 오후 2시", start="금화초등학교", hours="약 2시간",
@@ -91,7 +97,7 @@ COURSES = {
                ("3·1독립선언기념탑", "독립공원 안, 3·1운동의 뜻을 기리는 탑"),
                ("서대문형무소역사관", "1908년 경성감옥으로 문을 연 뒤 독립운동가들이 갇혔고, 해방 뒤에는 민주화운동가들이 갇혔던 곳")],
         photos=["독립문", "독립관", "서대문형무소역사관"],
-        photo_imgs={0: ("assets/img/walk/walk-photo-3.jpg", 270, "지난 산책 참가자들이 독립문 앞에서 찍은 단체 사진", "독립문 (지난 산책)")},
+        photo_imgs={0: ("assets/img/walk/walk-2025-dongnimmun.jpg", 506, "지난 산책 참가자들이 독립문 앞에서 찍은 단체 사진", "독립문 앞에서 (지난 산책)")},
     ),
 }
 
@@ -168,6 +174,13 @@ def page(fname, c):
         else:
             photos.append(f'<figure style="margin:0"><div class="ph"><span>사진 자리</span></div><figcaption>{esc(cap)}</figcaption></figure>')
     start_q = quote(c["start"])
+    voice_html = ""
+    if c.get("voice"):
+        q, ask = c["voice"]
+        voice_html = (f'<section class="section section--tight" aria-labelledby="voice-h"><div class="container">'
+                      f'<h2 id="voice-h" class="visually-hidden">해설사의 시선</h2>'
+                      f'<blockquote class="about-quote">“{esc(q)}”<cite>서울근대유적해설사업단, 해설사의 시선</cite></blockquote>'
+                      f'<p class="voice-ask">{esc(ask)}</p></div></section>\n  ')
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -240,7 +253,7 @@ def page(fname, c):
     </div>
   </section>
 
-  <section class="section" aria-labelledby="photos-h">
+  {voice_html}<section class="section" aria-labelledby="photos-h">
     <div class="container">
       <div class="section-head"><h2 id="photos-h">장소 사진</h2><p>협회 보유 사진으로 채웁니다.</p></div>
       <div class="photo-row">

@@ -707,3 +707,16 @@ li[id^="card-"]:target .course-card, .walk-sched tr:target th, .session:target, 
 .news-card:hover .news-card__title, .news-card:focus-visible .news-card__title { text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 900px) { .news-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .news-cards { grid-template-columns: 1fr; } }
+/* 해설사의 시선(코스 상세) · 참가자 후기 */
+.voice .about-quote, .section:not(.section--paper) > .container > .about-quote { background: var(--paper); margin-top: 0; }
+.voice-ask { margin-top: var(--sp-4); padding-left: var(--sp-6); font-weight: 700; color: var(--ink); }
+.reviews { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-5); }
+.reviews li { background: var(--white); border-top: 3px solid var(--ochre); padding: var(--sp-5); font-family: var(--font-serif); font-size: var(--fs-md); line-height: 1.6; color: var(--ink); }
+.reviews li b { color: var(--verdigris-dark); }
+.curriculum { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: var(--sp-3); counter-reset: cur; }
+.curriculum li { border: 1px solid var(--line); background: var(--white); padding: var(--sp-4); }
+.curriculum li span { display: block; font-size: var(--fs-xs); font-weight: 700; color: var(--verdigris-dark); }
+.curriculum li b { display: block; margin-top: var(--sp-1); font-family: var(--font-serif); font-size: var(--fs-md); color: var(--ink); }
+.curriculum li p { margin-top: var(--sp-1); font-size: var(--fs-sm); color: var(--muted); }
+@media (max-width: 900px) { .reviews { grid-template-columns: 1fr; } }
+.prog-how--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } @media (max-width: 900px) { .prog-how--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
