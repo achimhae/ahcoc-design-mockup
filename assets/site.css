@@ -720,3 +720,7 @@ li[id^="card-"]:target .course-card, .walk-sched tr:target th, .session:target, 
 .curriculum li p { margin-top: var(--sp-1); font-size: var(--fs-sm); color: var(--muted); }
 @media (max-width: 900px) { .reviews { grid-template-columns: 1fr; } }
 .prog-how--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } @media (max-width: 900px) { .prog-how--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* 강좌 회차에서 연계 행사로 가는 글 링크 */
+.session__link { margin-top: var(--sp-3); font-size: var(--fs-sm); }
+.session__link a { color: var(--verdigris); text-decoration: underline; text-underline-offset: 3px; }
