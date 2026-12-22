@@ -17,8 +17,8 @@
       ["서울근대사 산책", "walk.html"], ["고구려역사기행", "trip-goguryeo.html"],
       ["갑오농민전쟁 기행", "trip-donghak.html"], ["강화역사기행", "trip-ganghwa.html"] ] },
     { label: "서울 근대사 산책", href: "walk.html", key: "walk", sub: [
-      ["산책 소개", "walk.html"], ["북촌 사람들 이야기", "walk-bukchon.html"], ["갑신정변의 길", "walk-gapsin.html"],
-      ["대한제국의 길", "walk-daehan.html"], ["갑오개혁의 길", "walk-gabo.html"], ["침략의 길", "walk-chimryak.html"], ["민중이 외친 자주의 길", "walk-jaju.html"] ] },
+      ["산책 소개", "walk.html"], ["갑신정변의 길", "walk-gapsin.html"], ["갑오개혁의 길", "walk-gabo.html"],
+      ["대한제국의 길", "walk-daehan.html"], ["민중이 외친 자주의 길", "walk-jaju.html"], ["침략의 길", "walk-chimryak.html"], ["북촌 사람들 이야기", "walk-bukchon.html"] ] },
     { label: "기행 해설사 양성", href: "guide-training.html", key: "guide", sub: [
       ["해설사 양성과정 안내", "guide-training.html"], ["근대사 산책 해설사", "#"],
       ["항쟁사 기행 해설사", "#"], ["문화사 기행 해설사", "#"] ] },

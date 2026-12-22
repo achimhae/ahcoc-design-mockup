@@ -11,17 +11,17 @@ from html import escape
 ROOT = Path(__file__).resolve().parent.parent
 
 ORDER = [
-    ("walk-bukchon.html", "북촌 사람들 이야기"),
     ("walk-gapsin.html", "갑신정변의 길"),
-    ("walk-daehan.html", "대한제국의 길"),
     ("walk-gabo.html", "갑오개혁의 길"),
-    ("walk-chimryak.html", "침략의 길"),
+    ("walk-daehan.html", "대한제국의 길"),
     ("walk-jaju.html", "민중이 외친 자주의 길"),
+    ("walk-chimryak.html", "침략의 길"),
+    ("walk-bukchon.html", "북촌 사람들 이야기"),
 ]
 
 COURSES = {
     "walk-bukchon.html": dict(
-        no=1, when="10월 15일(목) 오후 3시", start="원서공원", hours="약 2시간",
+        no=6, when="4월 둘째 주 · 요일·시간 추후 안내", start="원서공원", hours="약 2시간",
         lead="창덕궁 담장 옆 원서동에서 정독도서관까지, 개화와 해방, 우리말과 한옥을 지킨 북촌 사람들의 자취를 따라 걷습니다.",
         themes=["개화파 젊은이들은 북촌 어느 사랑방에서 새 세상을 배웠나",
                 "해방 직후 새 나라를 준비한 사람들",
@@ -36,7 +36,7 @@ COURSES = {
         photos=["원서공원", "헌법재판소 재동 백송", "조선어학회 터 표석"],
     ),
     "walk-daehan.html": dict(
-        no=3, when="10월 18일(일) 오후 2시", start="덕수궁 대한문", hours="약 2시간",
+        no=3, when="3월 셋째 주 · 요일·시간 추후 안내", start="덕수궁 대한문", hours="약 2시간",
         lead="고종이 아관파천 뒤 돌아온 경운궁(덕수궁)과 정동을 걸으며, 자주 근대국가를 꿈꾼 대한제국의 도전과 좌절을 살펴봅니다.",
         themes=["고종은 왜 경복궁이 아닌 경운궁으로 돌아왔나",
                 "대한제국과 광무개혁이 그린 근대국가",
@@ -52,7 +52,7 @@ COURSES = {
         photo_imgs={0: ("assets/img/walk/walk-2025-deoksugung.jpg", 506, "지난 산책 참가자들이 덕수궁 붉은 벽돌 전각 앞에서 찍은 단체 사진", "덕수궁에서 (지난 산책)")},
     ),
     "walk-gabo.html": dict(
-        no=4, when="10월 23일(금) 오후 2시", start="경복궁 광화문", hours="약 2시간",
+        no=2, when="3월 둘째 주 · 요일·시간 추후 안내", start="경복궁 광화문", hours="약 2시간",
         lead="갑오개혁의 본산 군국기무처가 있던 수정전에서 을미사변의 현장 건청궁까지, 개혁과 경복궁 수난의 역사를 함께 봅니다.",
         themes=["갑오개혁은 누가, 무엇을 바꾸려 했나",
                 "일본군의 경복궁 점령과 개혁의 한계",
@@ -69,7 +69,7 @@ COURSES = {
                "나라가 위기에 빠졌을 때, 타협과 굴종뿐인 외교 앞에서 우리는 어떤 선택을 해야 하는가?"),
     ),
     "walk-chimryak.html": dict(
-        no=5, when="10월 24일(토) 오후 2시", start="남산골 한옥마을", hours="약 2시간",
+        no=5, when="4월 첫째 주 · 요일·시간 추후 안내", start="남산골 한옥마을", hours="약 2시간",
         lead="남산 북쪽 기슭에 남은 통감부와 통감관저, 조선신궁의 터를 따라 일제가 식민 지배를 준비하고 굳혀 간 과정을 봅니다.",
         themes=["일제는 왜 남산 기슭에 자리를 잡았나",
                 "통감부에서 총독부까지, 식민 지배는 어떻게 준비되었나",
@@ -85,7 +85,7 @@ COURSES = {
                "기억하지 못하는 역사는 되풀이됩니다. 부끄러운 역사를 잊지 않고 우리 역사의 주인공이 되어야 합니다."),
     ),
     "walk-jaju.html": dict(
-        no=6, when="10월 25일(일) 오후 2시", start="금화초등학교", hours="약 2시간",
+        no=4, when="3월 넷째 주 · 요일·시간 추후 안내", start="금화초등학교", hours="약 2시간",
         lead="임오군란의 현장에서 독립문과 독립관, 서대문형무소역사관까지 민중이 외친 자주와 민권의 길을 걷습니다.",
         themes=["임오군란, 군인과 도시 민중은 왜 일어났나",
                 "독립협회와 만민공동회가 외친 자주와 민권",
@@ -189,8 +189,8 @@ def page(fname, c):
 <meta name="robots" content="noindex, nofollow">
 <title>{esc(name)} — 서울 근대사 산책 | 남북역사문화교류협회 (디자인 시안 T4)</title>
 <link rel="icon" href="assets/img/favicon-180.png">
-<link rel="stylesheet" href="assets/site.css?v=23">
-<script src="assets/site.js?v=6" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=24">
+<script src="assets/site.js?v=7" defer></script>
 </head>
 <body data-section="walk">
 <div id="site-header"></div>

@@ -3,7 +3,7 @@
 사진: 2025 「조선 근대사 산책」 웹포스터 아래쪽의 경복궁 해설 장면. 원본 사진이 협회 폴더에 없어 포스터에서 잘라 쓴다.
 해상도가 낮아(464x448) 화면 전체로 늘리지 않고 오른쪽(모바일은 위쪽)에만 놓고, 나머지는 같은 사진을 흐려 잇는다.
 원본 사진을 구하면 PHOTO_BOX를 빼고 load_photo만 바꾸면 된다.
-2027년 일정이 정해지지 않아 날짜는 넣지 않는다.
+일정은 개편안(개요) 9장의 주 단위 일정. 요일·시간은 미정이라 넣지 않는다.
 사용(디자인_시안 폴더에서): python tools/make_walk_photo_banner.py <2025_조선_근대사_산책_웹포스터.jpg>
 """
 from __future__ import annotations
@@ -22,7 +22,8 @@ SOFT = (230, 234, 240)
 LEAD = "새로운 시선으로 바라보는"
 TITLE = "서울 근대사 산책"
 CREDIT = "사진: 경복궁 해설 현장(2025 산책)"
-COURSES = ["북촌 사람들 이야기", "갑신정변의 길", "대한제국의 길", "갑오개혁의 길", "침략의 길", "민중이 외친 자주의 길"]
+WHEN = "3월 첫째 주 ~ 4월 둘째 주 · 매주 한 길"
+COURSES = ["갑신정변의 길", "갑오개혁의 길", "대한제국의 길", "민중이 외친 자주의 길", "침략의 길", "북촌 사람들 이야기"]
 
 
 def load_photo(path: Path) -> Image.Image:
@@ -58,12 +59,13 @@ def pc(photo: Image.Image) -> Image.Image:
     canvas = Image.composite(sharp, canvas, ramp((w, h), x0, x0 + 170, False))
     im = shade(canvas, "left", 0.96, 0.0).convert("RGBA")
     d = ImageDraw.Draw(im)
-    d.text((64, 62), "서울근대유적해설사와 함께 걷는 역사 산책", font=font(F_BODY, 22), fill=OCHRE)
+    d.text((64, 62), "2027 봄 · 서울근대유적해설사와 함께 걷는 역사 산책", font=font(F_BODY, 22), fill=OCHRE)
     d.text((62, 106), LEAD, font=font(F_TITLE, 38), fill=WHITE)
     d.text((60, 160), TITLE, font=font(F_TITLE, 70), fill=WHITE)
     d.text((64, 262), "여섯 개의 길에서 만나는 우리 근대사", font=font(F_HEAD, 28), fill=WHITE)
+    d.text((64, 304), WHEN, font=font(F_BODY, 22), fill=SOFT)
     chips.start_x = 64
-    y = 336
+    y = 358
     for row in (COURSES[:3], COURSES[3:]):
         y = chips(d, 64, y, row, font(F_BODY, 18)) + 10
     # 오른쪽 아래는 밝은 마당이라 사진 설명을 어두운 왼쪽에 둔다
@@ -80,10 +82,10 @@ def mobile(photo: Image.Image) -> Image.Image:
     solid = Image.new("RGB", (w, h), INK)
     im = Image.composite(solid, canvas, ramp((w, h), 260, 450, True)).convert("RGBA")
     d = ImageDraw.Draw(im)
-    d.text((48, 416), LEAD, font=font(F_BODY, 26), fill=OCHRE)
+    d.text((48, 416), "2027 봄 · " + LEAD, font=font(F_BODY, 26), fill=OCHRE)
     d.text((44, 456), TITLE, font=font(F_TITLE, 76), fill=WHITE)
     d.text((48, 554), "여섯 개의 길에서 만나는 우리 근대사", font=font(F_HEAD, 30), fill=WHITE)
-    d.text((48, 602), "서울근대유적해설사와 함께 걷습니다", font=font(F_BODY, 24), fill=SOFT)
+    d.text((48, 602), WHEN, font=font(F_BODY, 24), fill=SOFT)
     credit(d, w, h, CREDIT, font(F_NOTE, 15))
     return im.convert("RGB")
 
